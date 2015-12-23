@@ -1,7 +1,7 @@
 Nebula is a Cloud Data Server based on the CDMI Version 1.1 specification, published by the Storage Network Industry
 Association ([http://www.snia.org/ SNIA]).
 
-More information on CDMI can be found [here](http://http://www.snia.org/cdmi here).
+More information on CDMI can be found [here](http://www.snia.org/cdmi)
 
 ## Server
 The current implementation is very basic, allowing for the creation of domains, domain members, realm maps, containers,
